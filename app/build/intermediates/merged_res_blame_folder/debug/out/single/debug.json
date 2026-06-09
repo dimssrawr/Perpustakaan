@@ -1,0 +1,186 @@
+[
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_activity_admin_main.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_admin_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_activity_add_edit_book.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_add_edit_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_item_admin_book.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_admin_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_item_book_vertical.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_book_vertical.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_activity_book_detail.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_book_detail.xml"
+    },
+    {
+        "merged": "com.smartlibrary.app-merged_res-39:/layout_activity_book_detail.xml.flat",
+        "source": "com.smartlibrary.app-main-41:/layout/activity_book_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_item_loan.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_loan.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_item_loan_report.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_loan_report.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_fragment_admin_book_list.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_admin_book_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_fragment_admin_dashboard.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\menu_admin_nav_menu.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\menu\\admin_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\menu_user_nav_menu.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\menu\\user_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_fragment_search.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_item_book_horizontal.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_book_horizontal.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_book.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_fragment_loan_history.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_loan_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_bg_auth_header.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\bg_auth_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_dashboard.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-merged_res-39:\\drawable_bg_splash.xml.flat",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\drawable\\bg_splash.xml"
+    }
+]

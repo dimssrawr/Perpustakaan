@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\fragment_search.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\item_book_vertical.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_book_vertical.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\activity_book_detail.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_book_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\item_loan_report.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_loan_report.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\item_loan.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_loan.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\activity_admin_main.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_admin_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "com.smartlibrary.app-mergeDebugResources-38:/layout/activity_book_detail.xml",
+        "source": "com.smartlibrary.app-main-41:/layout/activity_book_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\item_book_horizontal.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_book_horizontal.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\fragment_admin_dashboard.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\item_admin_book.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\item_admin_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\fragment_loan_history.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_loan_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\activity_add_edit_book.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_add_edit_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\fragment_admin_book_list.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\fragment_admin_book_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-mergeDebugResources-38:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\dimas\\.gradle\\daemon\\8.2\\com.smartlibrary.app-main-41:\\layout\\activity_splash.xml"
+    }
+]

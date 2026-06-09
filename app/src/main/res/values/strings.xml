@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Smart Library</string>
+    <string name="app_slogan">Perpustakaan Digital Masa Kini</string>
+    
+    <!-- Authentication -->
+    <string name="title_login">Login Ke Akun Anda</string>
+    <string name="title_register">Buat Akun Baru</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_fullname">Nama Lengkap</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar Sekarang</string>
+    <string name="txt_have_account">Sudah punya akun? Login</string>
+    <string name="txt_no_account">Belum punya akun? Registrasi</string>
+    <string name="err_empty_fields">Semua field harus diisi!</string>
+    <string name="err_invalid_login">Username atau password salah!</string>
+    <string name="err_username_exists">Username sudah terdaftar!</string>
+    
+    <!-- User Home / Dashboard -->
+    <string name="greeting_user">Halo, %1$s!</string>
+    <string name="subtitle_home">Temukan buku menarik hari ini</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_search">Cari</string>
+    <string name="menu_history">Riwayat</string>
+    <string name="menu_profile">Profil</string>
+    <string name="menu_admin_dashboard">Dashboard</string>
+    <string name="menu_admin_books">Kelola Buku</string>
+    
+    <!-- Book Details & Search -->
+    <string name="title_detail_book">Detail Buku</string>
+    <string name="label_author">Penulis:</string>
+    <string name="label_publisher">Penerbit:</string>
+    <string name="label_category">Kategori:</string>
+    <string name="label_stock">Stok:</string>
+    <string name="label_description">Sinopsis / Deskripsi</string>
+    <string name="btn_borrow">Pinjam Buku</string>
+    <string name="btn_return">Kembalikan Buku</string>
+    <string name="txt_borrow_success">Buku berhasil dipinjam!</string>
+    <string name="txt_borrow_out_of_stock">Stok buku habis!</string>
+    <string name="search_hint">Cari judul, penulis, atau kategori…</string>
+    
+    <!-- Admin Dashboard / Reports -->
+    <string name="admin_dashboard">Dashboard Admin</string>
+    <string name="stat_total_books">Total Buku</string>
+    <string name="stat_active_loans">Peminjaman Aktif</string>
+    <string name="stat_total_loans">Total Transaksi</string>
+    <string name="title_recent_loans">Laporan Peminjaman Terbaru</string>
+    <string name="btn_add_book">Tambah Buku</string>
+    <string name="title_add_book">Tambah Data Buku</string>
+    <string name="title_edit_book">Ubah Data Buku</string>
+    <string name="hint_book_title">Judul Buku</string>
+    <string name="hint_book_author">Penulis</string>
+    <string name="hint_book_publisher">Penerbit</string>
+    <string name="hint_book_category">Kategori</string>
+    <string name="hint_book_stock">Jumlah Stok</string>
+    <string name="hint_book_description">Deskripsi Singkat</string>
+    <string name="btn_save">Simpan</string>
+    <string name="txt_save_success">Data buku berhasil disimpan!</string>
+    <string name="txt_delete_confirm">Apakah Anda yakin ingin menghapus buku ini?</string>
+    <string name="txt_delete_success">Buku berhasil dihapus!</string>
+    
+    <!-- Profiles & Logout -->
+    <string name="label_username">Username</string>
+    <string name="label_email">Email</string>
+    <string name="label_role">Peran Pengguna</string>
+    <string name="btn_logout">Keluar</string>
+    
+    <!-- Loan status -->
+    <string name="status_borrowed">Dipinjam</string>
+    <string name="status_returned">Dikembalikan</string>
+</resources>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F4F6F9</color>
+    <color name="black">#000000</color>
+    <color name="coral_accent">#FF5722</color>
+    <color name="coral_light">#FBE9E7</color>
+    <color name="dark_navy">#1E1E2C</color>
+    <color name="indigo_accent">#5C6BC0</color>
+    <color name="indigo_deep">#3F51B5</color>
+    <color name="indigo_light">#E8EAF6</color>
+    <color name="primary">#3F51B5</color>
+    <color name="primary_light">#E8EAF6</color>
+    <color name="primary_variant">#303F9F</color>
+    <color name="secondary">#009688</color>
+    <color name="secondary_light">#E0F2F1</color>
+    <color name="secondary_variant">#00796B</color>
+    <color name="status_green">#2ECC71</color>
+    <color name="status_green_light">#E8F8F5</color>
+    <color name="status_red">#E74C3C</color>
+    <color name="status_red_light">#FDEDEC</color>
+    <color name="status_yellow">#F39C12</color>
+    <color name="status_yellow_light">#FEF9E7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EEEEEE</color>
+    <color name="teal_light">#E0F2F1</color>
+    <color name="teal_modern">#009688</color>
+    <color name="text_muted">#ADB5BD</color>
+    <color name="text_primary">#212529</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="book_cover_height">150dp</dimen>
+    <dimen name="book_cover_width">110dp</dimen>
+    <dimen name="book_detail_cover_height">240dp</dimen>
+    <dimen name="button_corner_radius">24dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_corner_radius_small">8dp</dimen>
+    <dimen name="margin_large">32dp</dimen>
+    <dimen name="margin_medium">24dp</dimen>
+    <dimen name="margin_normal">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_normal">16dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_normal">14sp</dimen>
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_title">24sp</dimen>
+    <string name="admin_dashboard">Dashboard Admin</string>
+    <string name="app_name">Smart Library</string>
+    <string name="app_slogan">Perpustakaan Digital Masa Kini</string>
+    <string name="btn_add_book">Tambah Buku</string>
+    <string name="btn_borrow">Pinjam Buku</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="btn_register">Daftar Sekarang</string>
+    <string name="btn_return">Kembalikan Buku</string>
+    <string name="btn_save">Simpan</string>
+    <string name="err_empty_fields">Semua field harus diisi!</string>
+    <string name="err_invalid_login">Username atau password salah!</string>
+    <string name="err_username_exists">Username sudah terdaftar!</string>
+    <string name="greeting_user">Halo, %1$s!</string>
+    <string name="hint_book_author">Penulis</string>
+    <string name="hint_book_category">Kategori</string>
+    <string name="hint_book_description">Deskripsi Singkat</string>
+    <string name="hint_book_publisher">Penerbit</string>
+    <string name="hint_book_stock">Jumlah Stok</string>
+    <string name="hint_book_title">Judul Buku</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_fullname">Nama Lengkap</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_username">Username</string>
+    <string name="label_author">Penulis:</string>
+    <string name="label_category">Kategori:</string>
+    <string name="label_description">Sinopsis / Deskripsi</string>
+    <string name="label_email">Email</string>
+    <string name="label_publisher">Penerbit:</string>
+    <string name="label_role">Peran Pengguna</string>
+    <string name="label_stock">Stok:</string>
+    <string name="label_username">Username</string>
+    <string name="menu_admin_books">Kelola Buku</string>
+    <string name="menu_admin_dashboard">Dashboard</string>
+    <string name="menu_history">Riwayat</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_profile">Profil</string>
+    <string name="menu_search">Cari</string>
+    <string name="search_hint">Cari judul, penulis, atau kategori…</string>
+    <string name="stat_active_loans">Peminjaman Aktif</string>
+    <string name="stat_total_books">Total Buku</string>
+    <string name="stat_total_loans">Total Transaksi</string>
+    <string name="status_borrowed">Dipinjam</string>
+    <string name="status_returned">Dikembalikan</string>
+    <string name="subtitle_home">Temukan buku menarik hari ini</string>
+    <string name="title_add_book">Tambah Data Buku</string>
+    <string name="title_detail_book">Detail Buku</string>
+    <string name="title_edit_book">Ubah Data Buku</string>
+    <string name="title_login">Login Ke Akun Anda</string>
+    <string name="title_recent_loans">Laporan Peminjaman Terbaru</string>
+    <string name="title_register">Buat Akun Baru</string>
+    <string name="txt_borrow_out_of_stock">Stok buku habis!</string>
+    <string name="txt_borrow_success">Buku berhasil dipinjam!</string>
+    <string name="txt_delete_confirm">Apakah Anda yakin ingin menghapus buku ini?</string>
+    <string name="txt_delete_success">Buku berhasil dihapus!</string>
+    <string name="txt_have_account">Sudah punya akun? Login</string>
+    <string name="txt_no_account">Belum punya akun? Registrasi</string>
+    <string name="txt_save_success">Data buku berhasil disimpan!</string>
+    <style name="Theme.SmartLibrary" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/secondary_light</item>
+        
+        
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+    <style name="Theme.SmartLibrary.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
